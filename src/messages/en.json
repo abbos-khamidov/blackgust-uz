@@ -15,7 +15,7 @@
     },
     "approach": {
       "title": "Approach — BlackGust",
-      "description": "How BlackGust delivers AI: forward-deployed engineers, diagnostic, pilot, integration and scale. Timelines, roles and what we need from you."
+      "description": "How BlackGust delivers AI: forward-deployed engineers, audit, pilot, integration and scale. Timelines, roles and what we need from you."
     },
     "solutions": {
       "title": "Solutions — BlackGust",
@@ -31,7 +31,7 @@
     },
     "pricing": {
       "title": "Pricing — BlackGust",
-      "description": "Turnkey development from {foundation}, {enterprise} and {sovereign}. Strategic consulting from {diagnostic}. Prices in USD, payment in UZS at the Central Bank rate."
+      "description": "Packages: Vault from {vault}, BlackGust from {blackgust}, BlackGust Group from {group}, Enterprise on request. Audit {audit}, pilot from {pilot}. Prices in USD, payment in UZS at the Central Bank rate on the invoice date."
     },
     "company": {
       "title": "Company — BlackGust",
@@ -43,7 +43,7 @@
     },
     "contact": {
       "title": "Contact — BlackGust",
-      "description": "Contact BlackGust: email, WhatsApp, phone and our headquarters in Tashkent. Request a free consultation or a diagnostic."
+      "description": "Contact BlackGust: email, WhatsApp, phone and our headquarters in Tashkent. Request a free consultation or an audit."
     },
     "aisolution": {
       "title": "AISolution — the company behind BlackGust",
@@ -127,7 +127,7 @@
         ],
         [
           "Engagement",
-          "Turnkey, from {foundation}"
+          "Packages from {vault}"
         ]
       ]
     },
@@ -193,7 +193,7 @@
         "title": "An on-site team accountable for outcomes, not hours",
         "items": [
           "Engineers work inside your processes, next to your teams",
-          "Diagnostic first: where AI pays off measurably, and where it doesn't",
+          "Audit first, or a diagnostic for Enterprise: where AI pays off measurably, and where it doesn't",
           "A pilot on one process, with before-and-after numbers",
           "Training for your staff and a real handover of knowledge",
           "Support and development after launch"
@@ -253,15 +253,15 @@
             ],
             [
               "Investment",
-              "Start with a free strategy session with our leadership. A diagnostic costs from {diagnostic} and is credited toward development. Turnkey development starts at {foundation}. Details on the [pricing](/pricing) page."
+              "Start with a free 45-minute consultation. The audit costs {audit}, is paid separately and is not credited toward the pilot. A pilot starts at {pilot} and takes 4 weeks. Packages start at {vault} for setup and {vaultMonthly} per month. For Enterprise the work starts with a diagnostic, price on request. Details on the [pricing](/pricing) page."
             ],
             [
               "Time to impact",
-              "An opportunity map with estimated impact in 3–4 weeks. A working pilot on one process in 6–10 weeks."
+              "The audit takes up to 2 business days, a working pilot on one process takes 4 weeks. For Enterprise, an opportunity map with estimated impact is ready after a 3–4 week diagnostic."
             ],
             [
               "What you risk",
-              "The cost of the diagnostic. If we don't find processes where the investment pays back, we say so and stop there."
+              "The cost of the audit. If we don't find processes where the investment pays back, we say so and stop there."
             ]
           ]
         },
@@ -271,15 +271,15 @@
           "qa": [
             [
               "How impact is measured",
-              "During the diagnostic we record a baseline: hours per process, cycle time, error rates, losses. The pilot measures the same metrics. The comparison is part of the report."
+              "Before the pilot we record a baseline: hours per process, cycle time, error rates, losses. The pilot measures the same metrics. The comparison is part of the report."
             ],
             [
               "Commercial model",
-              "A fixed-price turnkey contract with milestone acceptance, preceded by a paid diagnostic. Support and evolution under a separate annual contract. Payment in UZS at the Central Bank rate."
+              "A fixed-price contract with milestone acceptance, preceded by a paid audit. Payment in three parts: 30%, 40% and 30%, in UZS at the Central Bank rate on the invoice date. Support and evolution under a separate contract."
             ],
             [
               "Hidden costs",
-              "AI model and infrastructure costs are estimated as a separate line during the diagnostic. No surprises after launch."
+              "AI model and infrastructure costs are estimated as a separate line before the pilot. No surprises after launch."
             ],
             [
               "For finance teams",
@@ -358,7 +358,7 @@
     "sectors": {
       "label": "Industries",
       "title": "Where we work: government, corporations and large business",
-      "text": "Banks and fintech, plants and warehouses, construction sites and universities: the problems look alike — lots of data, lots of approvals, too little time. What differs is the systems and the regulation, and we account for both in the diagnostic.",
+      "text": "Banks and fintech, plants and warehouses, construction sites and universities: the problems look alike, with lots of data, lots of approvals and too little time. What differs is the systems and the regulation, and we account for both before work begins.",
       "more": "Learn more",
       "cells": [
         {
@@ -424,13 +424,13 @@
       "outcome": "Outcome",
       "phases": [
         {
-          "dur": "3–4 weeks",
-          "title": "Diagnostic",
-          "text": "Interviews, a systems and data audit, impact estimates.",
-          "out": "An opportunity map and a costed development plan"
+          "dur": "Up to 2 business days",
+          "title": "Audit",
+          "text": "Processes, systems, data, architecture and impact estimate.",
+          "out": "An impact estimate. For Enterprise, a diagnostic, 3–4 weeks: an opportunity map and a development plan"
         },
         {
-          "dur": "6–10 weeks",
+          "dur": "4 weeks",
           "title": "Pilot",
           "text": "The first process on real data, with real users.",
           "out": "A working solution and before/after numbers"
@@ -461,12 +461,12 @@
         "Role-based access: an agent sees only what its user may see",
         "Every query and agent action is logged",
         "Human approval for significant actions",
-        "NDA signed before the diagnostic begins"
+        "NDA signed before work begins"
       ]
     },
     "band": {
       "title": "Start with a strategy session with our leadership.",
-      "text": "Two hours, free and under NDA. Then a diagnostic from {diagnostic}, credited toward development.",
+      "text": "45 minutes, free and under NDA. Then an audit for {audit}, paid separately. For Enterprise the work starts with a diagnostic, price on request.",
       "cta1": "Request a session",
       "cta2": "FAQ"
     },
@@ -913,7 +913,7 @@
     "fde": {
       "label": "Forward-deployed engineers",
       "title": "One person accountable end to end",
-      "text": "Every engagement has a lead engineer. They run the diagnostic, build the pilot and stay through launch. You never have to re-explain the problem to three different teams.",
+      "text": "Every engagement has a lead engineer. They run the audit, or the diagnostic for Enterprise, build the pilot and stay through launch. You never have to re-explain the problem to three different teams.",
       "cells": [
         {
           "k": "Understands the process",
@@ -935,22 +935,23 @@
     "phases": {
       "label": "Phases",
       "title": "What happens in each phase",
-      "text": "Timelines are typical for a mid-sized engagement. The dated plan is fixed at the end of the diagnostic.",
+      "text": "Timelines are typical for a mid-sized engagement. The dated plan is fixed at the end of the audit, or of the diagnostic for Enterprise.",
       "youGet": "You get",
       "items": [
         {
-          "dur": "3–4 weeks · from {diagnostic}",
-          "title": "Diagnostic",
+          "dur": "Audit {audit}, up to 2 business days · Diagnostic for Enterprise on request, 3–4 weeks",
+          "title": "Audit, or a diagnostic for Enterprise",
           "list": [
-            "Interviews with leadership and process owners",
-            "Audit of systems, data and data quality",
+            "Audit: processes, systems, data, architecture",
+            "Diagnostic for Enterprise: interviews with leadership and process owners",
+            "Review of systems, data and data quality",
             "Baseline metrics",
             "3–5 candidate processes with impact estimates"
           ],
-          "out": "An opportunity map, an ROI estimate and a development plan. The document is yours even if we go no further; its cost is credited toward development."
+          "out": "An audit of everything: processes, systems, data, architecture and impact estimate. Paid separately, not credited toward the pilot. The diagnostic for Enterprise gives an opportunity map, an ROI estimate and a development plan. The document is yours even if we go no further."
         },
         {
-          "dur": "6–10 weeks · within the development contract",
+          "dur": "4 weeks · from {pilot}",
           "title": "Pilot",
           "list": [
             "One process, one user group",
@@ -961,7 +962,7 @@
           "out": "A working solution on real data and a before/after report."
         },
         {
-          "dur": "3–9 months · from {foundation}",
+          "dur": "Integration · from {integration}",
           "title": "Integration",
           "list": [
             "All required systems connected",
@@ -1213,7 +1214,7 @@
     "pilot": {
       "label": "Choosing the first process",
       "title": "What makes a good pilot",
-      "text": "The signs we look for during the diagnostic. The more of them a process has, the faster the pilot pays back.",
+      "text": "The signs we look for during the audit. The more of them a process has, the faster the pilot pays back.",
       "cells": [
         {
           "k": "Frequency",
@@ -1286,7 +1287,7 @@
     "cases": {
       "label": "Use cases",
       "title": "What can be solved in the pilot",
-      "text": "Use cases with measurable impact within 6–10 weeks.",
+      "text": "Use cases with measurable impact within 4 weeks.",
       "rows": [
         [
           "Citizen requests",
@@ -1466,7 +1467,7 @@
         {
           "k": "Contract",
           "h": "NDA and obligations",
-          "p": "A non-disclosure agreement before the diagnostic. Data-protection obligations in the main contract."
+          "p": "A non-disclosure agreement before work begins. Data-protection obligations in the main contract."
         }
       ]
     },
@@ -1480,98 +1481,118 @@
   "pricing": {
     "crumb": "Pricing",
     "title": "Priced for government and the largest companies",
-    "lede": "BlackGust is delivered turnkey: platform, engineers on site, integration and training in one fixed-price contract. Strategic consulting is a separate line. Prices are in US dollars; payment in UZS at the Central Bank rate on the invoice date.",
+    "lede": "BlackGust is sold in packages: setup and a platform subscription. The audit, pilot and integration are separate lines. Prices are in US dollars, payment in UZS at the Central Bank rate on the invoice date, in stages of 30%, 40% and 30%.",
     "dev": {
-      "label": "Turnkey development",
-      "title": "Three levels of engagement",
-      "text": "Minimum contract values. The final price is fixed after the diagnostic and does not change without a change in scope."
+      "label": "BlackGust packages",
+      "title": "Three packages and Enterprise",
+      "text": "Enterprise on request: the whole system for large companies and the public sector, starting with a diagnostic. Model on the client server: 15% off the subscription. Model on our server: from {hosting} per month extra."
     },
     "tiers": [
       {
-        "name": "Foundation",
-        "price": "from {foundation}",
-        "term": "3–4 months",
-        "for": "One business domain, end to end",
+        "name": "Vault",
+        "price": "from {vault}",
+        "term": "Package",
+        "for": "Setup, then a subscription from {vaultMonthly} per month",
         "items": [
-          "One module: Executive or Operations",
-          "Up to 5 connected systems",
-          "2–3 AI agents on real processes",
-          "BlackGust Cloud in Uzbekistan or your private cloud",
-          "Engineers on site, staff training"
+          "1 legal entity",
+          "Bank to 1C reconciliation",
+          "Balances",
+          "Receivables"
         ],
-        "cta": "Discuss Foundation"
+        "cta": "Discuss Vault"
       },
       {
-        "name": "Enterprise",
-        "price": "from {enterprise}",
-        "term": "6–9 months",
-        "for": "The organization as one model",
+        "name": "BlackGust",
+        "price": "from {blackgust}",
+        "term": "Package",
+        "for": "Setup, then a subscription from {blackgustMonthly} per month",
         "items": [
-          "Organization model across departments and branches",
-          "Up to 15 connected systems",
-          "6–12 agents, Executive console for leadership",
-          "Voice in Uzbek and Russian",
-          "On-premises deployment, single sign-on, audit"
+          "Vault and Executive",
+          "Company picture",
+          "Deviations",
+          "Forecast",
+          "Questions to the model"
         ],
-        "cta": "Discuss Enterprise",
+        "cta": "Discuss BlackGust",
         "hl": true
       },
       {
-        "name": "Sovereign",
-        "price": "from {sovereign}",
-        "term": "9–12+ months",
-        "for": "Government and national scale",
+        "name": "BlackGust Group",
+        "price": "from {group}",
+        "term": "Package",
+        "for": "Setup, then a subscription from {groupMonthly} per month",
         "items": [
-          "Air-gapped deployment in your perimeter",
-          "Local models fine-tuned on your data",
-          "Our security architecture and threat model",
-          "Several organizations or agencies on one platform",
-          "Procurement-ready documentation, dedicated team"
+          "Up to 5 legal entities",
+          "Everything in the BlackGust package",
+          "OPS: leads, tasks and documents"
         ],
-        "cta": "Discuss Sovereign"
+        "cta": "Discuss BlackGust Group"
       }
     ],
     "consult": {
-      "label": "Strategic consulting",
-      "title": "Consulting for leadership",
+      "label": "Services and consulting",
+      "title": "Delivery steps and consulting for leadership",
       "text": "Separate engagements for when you need an answer before building, or a partner at the top table. Simple consulting and ready-made solutions for smaller companies are provided by [AISolution](/aisolution).",
       "items": [
         {
           "k": "Start",
           "h": "Strategy session with leadership",
-          "p": "Two hours with our leadership under NDA: where AI changes your organization and where it doesn't.",
+          "p": "45 minutes with our leadership under NDA: where AI changes your organization and where it doesn't.",
           "price": "Free"
         },
         {
+          "k": "Up to 2 business days",
+          "h": "Audit",
+          "p": "An audit of everything: processes, systems, data, architecture and impact estimate. Paid separately, not credited toward the pilot.",
+          "price": "{audit}"
+        },
+        {
           "k": "3–4 weeks",
-          "h": "AI diagnostic",
-          "p": "Interviews, systems and data audit, baseline metrics, opportunity map with impact estimates. Credited toward development.",
-          "price": "from {diagnostic}"
+          "h": "Diagnostic for Enterprise",
+          "p": "For holdings, companies with more than 5 legal entities and public-sector clients. Interviews with leadership, a review of systems and data, baseline metrics, an opportunity map with impact estimates, an ROI estimate, a development plan.",
+          "price": "On request"
+        },
+        {
+          "k": "4 weeks",
+          "h": "Pilot",
+          "p": "One process on your data.",
+          "price": "from {pilot}"
+        },
+        {
+          "k": "After the pilot",
+          "h": "Integration",
+          "p": "Connection to your systems, scope by estimate.",
+          "price": "from {integration}"
+        },
+        {
+          "k": "One day",
+          "h": "Demo day",
+          "p": "One day on the client data, the result the same day.",
+          "price": "{demoDay}"
         },
         {
           "k": "6–8 weeks",
           "h": "AI strategy and transformation roadmap",
           "p": "A board-level strategy: target model, priorities, budget, team, risks and a three-year roadmap.",
-          "price": "from {strategy}"
+          "price": "On request"
         },
         {
           "k": "6–10 weeks",
           "h": "Sovereign AI architecture",
           "p": "Architecture, security model and infrastructure specification for an air-gapped or on-premises AI platform.",
-          "price": "from {architecture}"
+          "price": "On request"
         },
         {
           "k": "Program",
           "h": "AI program for leadership",
           "p": "A closed program for the top team: what AI can do, how to manage it, how to measure it. On your real cases.",
-          "price": "from {academy}"
+          "price": "On request"
         },
         {
           "k": "Monthly",
           "h": "Chief AI Officer as a service",
           "p": "A senior advisor working with your leadership: priorities, vendor selection, oversight of AI projects.",
-          "price": "from {advisory}",
-          "unit": "per month"
+          "price": "On request"
         }
       ]
     },
@@ -1816,15 +1837,15 @@
         "items": [
           [
             "What impact can we expect?",
-            "It depends on the process. Typical outcomes: routine operations take a fraction of the time, leadership questions are answered in seconds instead of days, and fewer losses come from missed deadlines. The diagnostic gives a concrete estimate for your organization, built on your numbers."
+            "It depends on the process. Typical outcomes: routine operations take a fraction of the time, leadership questions are answered in seconds instead of days, and fewer losses come from missed deadlines. The audit, or the diagnostic for Enterprise, gives an impact estimate for your organization, built on your numbers."
           ],
           [
             "How long until the first result?",
-            "An opportunity map with estimates in 3–4 weeks. A working pilot on one process 6–10 weeks after the diagnostic."
+            "The audit takes up to 2 business days. A working pilot on one process is ready in 4 weeks. For Enterprise, an opportunity map with estimates is ready after a 3–4 week diagnostic."
           ],
           [
             "What if it doesn't work?",
-            "The work is split into phases with separate acceptance, and it starts with a diagnostic from {diagnostic}. If we don't find processes where the investment pays back, we say so before any development begins."
+            "The work is split into phases with separate acceptance, and it starts with an audit for {audit}. If we don't find processes where the investment pays back, we say so before any development begins. For Enterprise the work starts with a diagnostic, price on request."
           ],
           [
             "Why not build this with our own IT team?",
@@ -1836,7 +1857,7 @@
           ],
           [
             "Who will work on our project?",
-            "A lead engineer who runs the project from diagnostic to launch, plus a team sized to the task. You'll know their names and experience before we start."
+            "A lead engineer who runs the project from audit to launch, plus a team sized to the task. You'll know their names and experience before we start."
           ]
         ]
       },
@@ -1846,7 +1867,7 @@
         "items": [
           [
             "How much does it cost?",
-            "The strategy session is free. Diagnostic from {diagnostic}, credited toward development. Turnkey development: Foundation from {foundation}, Enterprise from {enterprise}, Sovereign from {sovereign}. Details on the [pricing](/pricing) page."
+            "The consultation is free, 45 minutes. The audit is {audit}, paid separately and not credited toward the pilot. Pilot from {pilot}, 4 weeks, integration from {integration}. Packages: Vault from {vault} and from {vaultMonthly} per month, BlackGust from {blackgust} and from {blackgustMonthly} per month, BlackGust Group from {group} and from {groupMonthly} per month, Enterprise on request. For Enterprise the work starts with a diagnostic, price on request. Details on the [pricing](/pricing) page."
           ],
           [
             "What currency do you invoice in?",
@@ -1884,7 +1905,7 @@
           ],
           [
             "What servers do local models need?",
-            "It depends on load and the models chosen. Air-gapped deployments usually need GPU servers. We prepare the spec during the diagnostic."
+            "It depends on load and the models chosen. Air-gapped deployments usually need GPU servers. For Enterprise we prepare the spec during the diagnostic."
           ],
           [
             "How do users sign in?",
@@ -2015,12 +2036,12 @@
       }
     },
     "hoursTitle": "Hours",
-    "hours": "Mon–Sat, 9:00–19:00 Tashkent time (GMT+5). A consultant replies within an hour; our AI assistant answers around the clock.",
+    "hours": "Mon–Sat, 9:00–19:00 Tashkent time (GMT+5). A consultant replies within an hour.",
     "nextTitle": "What happens next",
     "next": [
       "A consultant clarifies the problem and a convenient time",
       "A call with an engineer: is it solvable, and where to start",
-      "A diagnostic proposal with scope and timeline"
+      "An audit proposal with scope and timeline, or a diagnostic proposal for Enterprise"
     ],
     "form": {
       "name": "Name",
@@ -2042,7 +2063,8 @@
       ],
       "interests": [
         "Free consultation",
-        "Diagnostic",
+        "Audit",
+        "Diagnostic for Enterprise",
         "Platform demo",
         "Pilot",
         "Security documentation",
@@ -2102,7 +2124,7 @@
         ],
         [
           "BlackGust",
-          "Government bodies, national companies and large holdings: a turnkey organization model, sovereign deployment, contracts from {foundation}.",
+          "Government bodies, national companies and large holdings: a turnkey organization model, sovereign deployment, Enterprise on request.",
           "blackgust.uz"
         ]
       ]

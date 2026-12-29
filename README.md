@@ -35,8 +35,8 @@ npm run build && npm start     # production
 
 ## Pricing
 All prices in USD (`src/config/site.ts`), payment in UZS at the Central Bank rate on the invoice date.
-- Turnkey development: Foundation from $90,000 · Enterprise from $250,000 · Sovereign from $490,000
-- Consulting: strategy session free · diagnostic from $29,000 · AI strategy from $59,000 · sovereign AI architecture from $79,000 · leadership program from $19,000 · fractional CAIO from $20,000 / month
+- Packages: Vault from $1,990 + from $290/month · BlackGust from $4,990 + from $590/month · BlackGust Group from $9,990 + from $1,190/month · Enterprise on request. Model on the client server: 15% off the subscription, on our server: from $200/month extra.
+- Services: consultation 45 minutes, free · audit $490, up to 2 business days, paid separately, not credited toward the pilot · diagnostic for Enterprise on request, 3–4 weeks · pilot from $4,990, 4 weeks · integration from $9,990 · demo day $490 · consulting on request. Payment 30/40/30.
 - Simple consulting and small-company work stays with AISolution (aisolution.uz).
 
 ## Lead form

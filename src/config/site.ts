@@ -51,21 +51,24 @@ export type Currency = "USD";
 export const currencyByLocale: Record<Locale, Currency> = { uz: "USD", ru: "USD", en: "USD", zh: "USD", ko: "USD" };
 
 /**
- * Minimum ("from") list prices. Edit here — every page and every language picks them up.
- * Development = turnkey contracts. Consulting = separate engagements.
+ * Price list of 2026-12-17, the same as lib/pricing.ts on aisolution.uz: change it there first.
+ * Every page and every language picks the numbers up from here. All are "from" except audit and demoDay.
  */
 export const prices = {
   USD: {
-    // turnkey development tiers
-    foundation: 90_000,
-    enterprise: 250_000,
-    sovereign: 490_000,
-    // consulting
-    diagnostic: 29_000, // AI diagnostic, credited toward development
-    strategy: 59_000, // AI strategy & transformation roadmap
-    architecture: 79_000, // sovereign AI architecture & security design
-    academy: 19_000, // executive AI program for leadership
-    advisory: 20_000, // Chief AI Officer as a service, per month
+    // packages: setup and monthly subscription (Enterprise is on request)
+    vault: 1_990,
+    vaultMonthly: 290,
+    blackgust: 4_990,
+    blackgustMonthly: 590,
+    group: 9_990,
+    groupMonthly: 1_190,
+    hosting: 200, // model on our server, per month on top of the subscription
+    // services
+    audit: 490, // paid separately, not credited toward the pilot
+    pilot: 4_990, // 4 weeks
+    integration: 9_990,
+    demoDay: 490,
   },
 } as const;
 

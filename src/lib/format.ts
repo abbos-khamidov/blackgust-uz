@@ -24,10 +24,10 @@ export function moneyCompact(locale: Locale, amount: number): string {
   return money(locale, amount, { notation: "compact", minimumFractionDigits: 0, maximumFractionDigits: 2 });
 }
 
-/** Variables available inside every message string as {name}. */
+/** Variables available inside every message string as {name}. narrowSymbol: "$1,990", not "US$1,990", in zh and ko. */
 export function priceVars(locale: Locale): Record<string, string> {
   const p = prices[currencyByLocale[locale] ?? "USD"];
-  return Object.fromEntries(Object.entries(p).map(([k, v]) => [k, money(locale, v)]));
+  return Object.fromEntries(Object.entries(p).map(([k, v]) => [k, money(locale, v, { currencyDisplay: "narrowSymbol" })]));
 }
 
 export function fill(str: string, vars: Record<string, string | number>): string {

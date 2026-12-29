@@ -15,7 +15,7 @@
     },
     "approach": {
       "title": "Yondashuv — BlackGust",
-      "description": "BlackGust sun’iy intellektni qanday joriy qiladi: obyektdagi muhandislar, diagnostika, pilot, integratsiya va kengaytirish. Muddatlar, rollar va buyurtmachidan nima kerak."
+      "description": "BlackGust sun’iy intellektni qanday joriy qiladi: obyektdagi muhandislar, audit, pilot, integratsiya va kengaytirish. Muddatlar, rollar va buyurtmachidan nima kerak."
     },
     "solutions": {
       "title": "Yechimlar — BlackGust",
@@ -31,7 +31,7 @@
     },
     "pricing": {
       "title": "Narxlar — BlackGust",
-      "description": "Kalit topshirish asosida ishlab chiqish {foundation}, {enterprise} va {sovereign} dan. Strategik konsalting {diagnostic} dan. Narxlar USD da, to‘lov Markaziy bank kursi bo‘yicha so‘mda."
+      "description": "Paketlar: Vault {vault} dan, BlackGust {blackgust} dan, BlackGust Group {group} dan, Enterprise so‘rov bo‘yicha. Audit {audit}, pilot {pilot} dan. Narxlar USD da, to‘lov hisob-faktura kunidagi Markaziy bank kursi bo‘yicha so‘mda."
     },
     "company": {
       "title": "Kompaniya — BlackGust",
@@ -43,7 +43,7 @@
     },
     "contact": {
       "title": "Aloqa — BlackGust",
-      "description": "BlackGust bilan bog‘lanish: pochta, WhatsApp, telefon va Toshkentdagi bosh ofis. Strategik sessiya yoki diagnostikaga ariza."
+      "description": "BlackGust bilan bog‘lanish: pochta, WhatsApp, telefon va Toshkentdagi bosh ofis. Strategik sessiya yoki auditga ariza."
     },
     "aisolution": {
       "title": "AISolution — BlackGust ortidagi kompaniya",
@@ -127,7 +127,7 @@
         ],
         [
           "Format",
-          "Kalit topshirish, {foundation} dan"
+          "Paketlar {vault} dan"
         ]
       ]
     },
@@ -193,7 +193,7 @@
         "title": "Obyektdagi jamoa soat uchun emas, natija uchun javob beradi",
         "items": [
           "Muhandislar jarayonlaringiz ichida, jamoalaringiz yonida ishlaydi",
-          "Avval diagnostika: SI qayerda o‘lchanadigan natija beradi, qayerda yo‘q",
+          "Avval audit, Enterprise uchun diagnostika: SI qayerda o‘lchanadigan natija beradi, qayerda yo‘q",
           "Bitta jarayonda pilot, «oldin» va «keyin» raqamlari bilan",
           "Xodimlarni o‘qitish va bilimni haqiqiy topshirish",
           "Ishga tushirilgandan keyin qo‘llab-quvvatlash va rivojlantirish"
@@ -253,15 +253,15 @@
             ],
             [
               "Investitsiya",
-              "Rahbariyatimiz bilan bepul strategik sessiyadan boshlang. Diagnostika — {diagnostic} dan, ishlab chiqishga hisoblanadi. Kalit topshirish asosida ishlab chiqish — {foundation} dan. Batafsil [«Narxlar»](/pricing) sahifasida."
+              "45 daqiqalik bepul konsultatsiyadan boshlang. Audit {audit} turadi va alohida to‘lanadi, pilot narxiga hisoblanmaydi. Pilot {pilot} dan, 4 hafta. Paketlar: o‘rnatish {vault} dan va oyiga {vaultMonthly} dan. Enterprise uchun ish diagnostikadan boshlanadi, narxi so‘rov bo‘yicha. Batafsil [«Narxlar»](/pricing) sahifasida."
             ],
             [
               "Natijagacha muddat",
-              "Ta’siri baholangan imkoniyatlar xaritasi — 3–4 haftada. Bitta jarayonda ishlaydigan pilot — 6–10 haftada."
+              "Audit 2 ish kunigacha, bitta jarayonda ishlaydigan pilot 4 hafta davom etadi. Enterprise uchun ta’siri baholangan imkoniyatlar xaritasi 3–4 haftalik diagnostikadan keyin tayyor bo‘ladi."
             ],
             [
               "Siz nimani tavakkal qilasiz",
-              "Diagnostika narxini. Agar sarmoya o‘zini oqlaydigan jarayonlarni topmasak, buni ochiq aytamiz va shu yerda to‘xtaymiz."
+              "Audit narxini. Agar sarmoya o‘zini oqlaydigan jarayonlarni topmasak, buni ochiq aytamiz va shu yerda to‘xtaymiz."
             ]
           ]
         },
@@ -271,15 +271,15 @@
           "qa": [
             [
               "Natija qanday o‘lchanadi",
-              "Diagnostikada boshlang‘ich darajani qayd etamiz: jarayonga ketadigan soatlar, sikl davomiyligi, xatolar, yo‘qotishlar. Pilotda xuddi shu ko‘rsatkichlarni o‘lchaymiz. Taqqoslash — hisobotning bir qismi."
+              "Pilotdan oldin boshlang‘ich darajani qayd etamiz: jarayonga ketadigan soatlar, sikl davomiyligi, xatolar, yo‘qotishlar. Pilotda xuddi shu ko‘rsatkichlarni o‘lchaymiz. Taqqoslash hisobotga kiradi."
             ],
             [
               "Tijorat modeli",
-              "Bosqichma-bosqich qabul qilinadigan qat’iy narxli kalit topshirish shartnomasi, undan oldin — pullik diagnostika. Kuzatib borish va rivojlantirish — alohida yillik shartnoma bo‘yicha. To‘lov Markaziy bank kursi bo‘yicha so‘mda."
+              "Bosqichma-bosqich qabul qilinadigan qat’iy narxli shartnoma, undan oldin pullik audit. To‘lov uch qismda: 30%, 40% va 30%, hisob-faktura kunidagi Markaziy bank kursi bo‘yicha so‘mda. Kuzatib borish va rivojlantirish alohida shartnoma bo‘yicha."
             ],
             [
               "Yashirin xarajatlar",
-              "SI modellari va infratuzilma narxini diagnostikadayoq alohida qator sifatida hisoblaymiz. Ishga tushirilgandan keyin kutilmagan holatlar bo‘lmaydi."
+              "SI modellari va infratuzilma narxini pilotdan oldinoq alohida qator sifatida hisoblaymiz. Ishga tushirilgandan keyin kutilmagan holatlar bo‘lmaydi."
             ],
             [
               "Moliya xizmati uchun",
@@ -358,7 +358,7 @@
     "sectors": {
       "label": "Sohalar",
       "title": "Qayerda ishlaymiz: davlat, korporatsiyalar va yirik biznes",
-      "text": "Banklar va fintex, zavodlar va omborlar, qurilish maydonlari va universitetlar: vazifalar o‘xshash — ma’lumot ko‘p, kelishuvlar ko‘p, vaqt kam. Farq tizimlar va tartibga solishda — ikkalasini ham diagnostikada hisobga olamiz.",
+      "text": "Banklar va fintex, zavodlar va omborlar, qurilish maydonlari va universitetlar: vazifalar o‘xshash, ma’lumot ko‘p, kelishuvlar ko‘p, vaqt kam. Farq tizimlar va tartibga solishda, ikkalasini ham ish boshlanishidan oldin hisobga olamiz.",
       "more": "Batafsil",
       "cells": [
         {
@@ -424,13 +424,13 @@
       "outcome": "Natija",
       "phases": [
         {
-          "dur": "3–4 hafta",
-          "title": "Diagnostika",
-          "text": "Intervyular, tizimlar va ma’lumotlar auditi, ta’sirni baholash.",
-          "out": "Imkoniyatlar xaritasi va hisob-kitobli ishlab chiqish rejasi"
+          "dur": "2 ish kunigacha",
+          "title": "Audit",
+          "text": "Jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi.",
+          "out": "Samara bahosi. Enterprise uchun diagnostika, 3–4 hafta: imkoniyatlar xaritasi va ishlab chiqish rejasi"
         },
         {
-          "dur": "6–10 hafta",
+          "dur": "4 hafta",
           "title": "Pilot",
           "text": "Haqiqiy ma’lumotlar va haqiqiy foydalanuvchilar bilan birinchi jarayon.",
           "out": "Ishlaydigan yechim va «oldin / keyin» raqamlari"
@@ -461,12 +461,12 @@
         "Rolga asoslangan kirish: agent faqat foydalanuvchiga ruxsat etilganini ko‘radi",
         "Har bir so‘rov va agent harakati jurnalda",
         "Muhim harakatlar uchun inson tasdig‘i",
-        "Diagnostika boshlanishidan oldin NDA"
+        "Ish boshlanishidan oldin NDA"
       ]
     },
     "band": {
       "title": "Rahbariyatimiz bilan strategik sessiyadan boshlang.",
-      "text": "Ikki soat, bepul va NDA doirasida. Keyin — ishlab chiqishga hisoblanadigan {diagnostic} dan diagnostika.",
+      "text": "45 daqiqa, bepul va NDA doirasida. Keyin {audit} turadigan audit, alohida to‘lanadi. Enterprise uchun ish diagnostikadan boshlanadi, narxi so‘rov bo‘yicha.",
       "cta1": "Sessiyaga ariza",
       "cta2": "Savollar"
     },
@@ -913,7 +913,7 @@
     "fde": {
       "label": "Obyektdagi muhandislar",
       "title": "Butun yo‘l uchun bitta odam javobgar",
-      "text": "Har bir loyihaga yetakchi muhandis biriktiriladi. U diagnostikani o‘tkazadi, pilotni quradi va ishga tushirilgunga qadar qoladi. Vazifani uchta turli jamoaga qayta-qayta tushuntirishingiz shart emas.",
+      "text": "Har bir loyihaga yetakchi muhandis biriktiriladi. U auditni, Enterprise uchun diagnostikani o‘tkazadi, pilotni quradi va ishga tushirilgunga qadar qoladi. Vazifani uchta turli jamoaga qayta-qayta tushuntirishingiz shart emas.",
       "cells": [
         {
           "k": "Jarayonni tushunadi",
@@ -935,22 +935,23 @@
     "phases": {
       "label": "Bosqichlar",
       "title": "Har bir bosqichda nima bo‘ladi",
-      "text": "Muddatlar o‘rtacha hajmdagi loyiha uchun odatiy. Sanali reja diagnostika natijalari bo‘yicha belgilanadi.",
+      "text": "Muddatlar o‘rtacha hajmdagi loyiha uchun odatiy. Sanali reja audit natijalari bo‘yicha, Enterprise uchun diagnostika natijalari bo‘yicha belgilanadi.",
       "youGet": "Siz olasiz",
       "items": [
         {
-          "dur": "3–4 hafta · {diagnostic} dan",
-          "title": "Diagnostika",
+          "dur": "Audit {audit}, 2 ish kunigacha · Enterprise uchun diagnostika so‘rov bo‘yicha, 3–4 hafta",
+          "title": "Audit yoki Enterprise uchun diagnostika",
           "list": [
-            "Rahbariyat va jarayon egalari bilan intervyular",
-            "Tizimlar, ma’lumotlar va ularning sifati auditi",
+            "Audit: jarayonlar, tizimlar, ma’lumotlar, arxitektura",
+            "Enterprise uchun diagnostika: rahbariyat va jarayon egalari bilan intervyular",
+            "Tizimlar, ma’lumotlar va ularning sifatini tahlil qilish",
             "Boshlang‘ich ko‘rsatkichlar",
             "Ta’siri baholangan 3–5 nomzod jarayon"
           ],
-          "out": "Imkoniyatlar xaritasi, o‘zini oqlashni baholash va ishlab chiqish rejasi. Agar davom etmasak ham, hujjat sizda qoladi; uning narxi ishlab chiqishga hisoblanadi."
+          "out": "Hammasining auditi: jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi. Enterprise uchun diagnostika imkoniyatlar xaritasi, o‘zini oqlash bahosi va ishlab chiqish rejasini beradi. Agar davom etmasak ham, hujjat sizda qoladi."
         },
         {
-          "dur": "6–10 hafta · ishlab chiqish shartnomasi doirasida",
+          "dur": "4 hafta · {pilot} dan",
           "title": "Pilot",
           "list": [
             "Bitta jarayon, bitta foydalanuvchilar guruhi",
@@ -961,7 +962,7 @@
           "out": "Haqiqiy ma’lumotlarda ishlaydigan yechim va «oldin / keyin» hisoboti."
         },
         {
-          "dur": "3–9 oy · {foundation} dan",
+          "dur": "Integratsiya · {integration} dan",
           "title": "Integratsiya",
           "list": [
             "Barcha kerakli tizimlarni ulash",
@@ -1213,7 +1214,7 @@
     "pilot": {
       "label": "Birinchi jarayonni qanday tanlash",
       "title": "Yaxshi pilot qanday bo‘lishi kerak",
-      "text": "Diagnostikada izlaydigan belgilarimiz. Mosliklar qancha ko‘p bo‘lsa, pilot shuncha tez o‘zini oqlaydi.",
+      "text": "Auditda izlaydigan belgilarimiz. Mosliklar qancha ko‘p bo‘lsa, pilot shuncha tez o‘zini oqlaydi.",
       "cells": [
         {
           "k": "Chastota",
@@ -1286,7 +1287,7 @@
     "cases": {
       "label": "Vazifalar",
       "title": "Pilotdayoq nimani hal qilish mumkin",
-      "text": "6–10 haftada o‘lchanadigan ta’sirga ega vazifalar.",
+      "text": "4 haftada o‘lchanadigan ta’sirga ega vazifalar.",
       "rows": [
         [
           "Fuqarolar murojaatlari",
@@ -1466,7 +1467,7 @@
         {
           "k": "Shartnoma",
           "h": "NDA va majburiyatlar",
-          "p": "Diagnostikadan oldin oshkor qilmaslik to‘g‘risida kelishuv. Asosiy shartnomada ma’lumotlarni himoya qilish majburiyatlari."
+          "p": "Ish boshlanishidan oldin oshkor qilmaslik to‘g‘risida kelishuv. Asosiy shartnomada ma’lumotlarni himoya qilish majburiyatlari."
         }
       ]
     },
@@ -1480,98 +1481,118 @@
   "pricing": {
     "crumb": "Narxlar",
     "title": "Davlat va eng yirik kompaniyalar uchun narxlar",
-    "lede": "BlackGust kalit topshirish asosida joriy etiladi: platforma, obyektdagi muhandislar, integratsiya va o‘qitish qat’iy narxli bitta shartnomada. Strategik konsalting — alohida qator. Narxlar AQSh dollarida; to‘lov hisob-faktura sanasidagi Markaziy bank kursi bo‘yicha so‘mda.",
+    "lede": "BlackGust paketlar bo‘yicha sotiladi: o‘rnatish va platformaga obuna. Audit, pilot va integratsiya alohida qatorda. Narxlar AQSh dollarida, to‘lov hisob-faktura kunidagi Markaziy bank kursi bo‘yicha so‘mda, 30%, 40% va 30% bosqichlarda.",
     "dev": {
-      "label": "Kalit topshirish asosida ishlab chiqish",
-      "title": "Joriy etishning uch darajasi",
-      "text": "Shartnomaning eng kam qiymati. Yakuniy narx diagnostikadan keyin belgilanadi va hajm o‘zgarmaguncha o‘zgarmaydi."
+      "label": "BlackGust paketlari",
+      "title": "Uchta paket va Enterprise",
+      "text": "Enterprise so‘rov bo‘yicha: yirik kompaniyalar va davlat sektori uchun butun tizim, diagnostikadan boshlanadi. Model mijoz serverida: obunadan 15% chegiriladi. Model bizning serverimizda: oyiga {hosting} dan qo‘shiladi."
     },
     "tiers": [
       {
-        "name": "Foundation",
-        "price": "{foundation} dan",
-        "term": "3–4 oy",
-        "for": "Biznesning bitta yo‘nalishi to‘liq",
+        "name": "Vault",
+        "price": "{vault} dan",
+        "term": "Paket",
+        "for": "O‘rnatish, keyin obuna oyiga {vaultMonthly} dan",
         "items": [
-          "Bitta modul: Executive yoki Operations",
-          "5 tagacha ulangan tizim",
-          "Haqiqiy jarayonlarda 2–3 SI-agent",
-          "O‘zbekistondagi BlackGust buluti yoki xususiy bulutingiz",
-          "Obyektdagi muhandislar, xodimlarni o‘qitish"
+          "1 yuridik shaxs",
+          "Bank va 1C solishtiruvi",
+          "Qoldiqlar",
+          "Debitorlik qarzi"
         ],
-        "cta": "Foundation ni muhokama qilish"
+        "cta": "Vault bo‘yicha gaplashish"
       },
       {
-        "name": "Enterprise",
-        "price": "{enterprise} dan",
-        "term": "6–9 oy",
-        "for": "Tashkilot yagona model sifatida",
+        "name": "BlackGust",
+        "price": "{blackgust} dan",
+        "term": "Paket",
+        "for": "O‘rnatish, keyin obuna oyiga {blackgustMonthly} dan",
         "items": [
-          "Barcha bo‘linma va filiallar bo‘yicha tashkilot modeli",
-          "15 tagacha ulangan tizim",
-          "6–12 agent, rahbariyat uchun Executive paneli",
-          "O‘zbek va rus tilida ovoz",
-          "On-premise, yagona kirish, audit"
+          "Vault va Executive",
+          "Kompaniya manzarasi",
+          "Og‘ishlar",
+          "Prognoz",
+          "Modelga savollar"
         ],
-        "cta": "Enterprise ni muhokama qilish",
+        "cta": "BlackGust bo‘yicha gaplashish",
         "hl": true
       },
       {
-        "name": "Sovereign",
-        "price": "{sovereign} dan",
-        "term": "9–12+ oy",
-        "for": "Davlat va milliy miqyos",
+        "name": "BlackGust Group",
+        "price": "{group} dan",
+        "term": "Paket",
+        "for": "O‘rnatish, keyin obuna oyiga {groupMonthly} dan",
         "items": [
-          "Perimetringiz ichidagi yopiq kontur",
-          "Ma’lumotlaringizda qo‘shimcha o‘qitilgan mahalliy modellar",
-          "Bizning xavfsizlik arxitekturamiz va tahdidlar modeli",
-          "Bitta platformada bir nechta tashkilot yoki idora",
-          "Xaridlar uchun hujjatlar, alohida jamoa"
+          "5 tagacha yuridik shaxs",
+          "BlackGust paketidagi hammasi",
+          "OPS: lidlar, vazifalar va hujjatlar"
         ],
-        "cta": "Sovereign ni muhokama qilish"
+        "cta": "BlackGust Group bo‘yicha gaplashish"
       }
     ],
     "consult": {
-      "label": "Strategik konsalting",
-      "title": "Rahbariyat uchun konsalting",
+      "label": "Xizmatlar va konsalting",
+      "title": "Joriy qilish bosqichlari va rahbariyat uchun konsalting",
       "text": "Ishlab chiqish boshlanishidan oldin javob kerak bo‘lganda yoki birinchi shaxs darajasidagi hamkor kerak bo‘lganda — alohida loyihalar. Kichik kompaniyalar uchun oddiy konsalting va tayyor yechimlarni [AISolution](/aisolution) taqdim etadi.",
       "items": [
         {
           "k": "Boshlash",
           "h": "Rahbariyat bilan strategik sessiya",
-          "p": "NDA doirasida rahbariyatimiz bilan ikki soat: SI tashkilotingizni qayerda o‘zgartiradi, qayerda yo‘q.",
+          "p": "NDA doirasida rahbariyatimiz bilan 45 daqiqa: SI tashkilotingizni qayerda o‘zgartiradi, qayerda yo‘q.",
           "price": "Bepul"
         },
         {
+          "k": "2 ish kunigacha",
+          "h": "Audit",
+          "p": "Hammasining auditi: jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi.",
+          "price": "{audit}"
+        },
+        {
           "k": "3–4 hafta",
-          "h": "SI-diagnostika",
-          "p": "Intervyular, tizimlar va ma’lumotlar auditi, boshlang‘ich ko‘rsatkichlar, ta’siri baholangan imkoniyatlar xaritasi. Ishlab chiqishga hisoblanadi.",
-          "price": "{diagnostic} dan"
+          "h": "Enterprise uchun diagnostika",
+          "p": "Xoldinglar, 5 tadan ortiq yuridik shaxsga ega kompaniyalar va davlat buyurtmachilari uchun. Rahbarlar bilan intervyular, tizimlar va ma’lumotlar tahlili, boshlang‘ich ko‘rsatkichlar, ta’siri baholangan imkoniyatlar xaritasi, o‘zini oqlash bahosi, ishlab chiqish rejasi.",
+          "price": "So‘rov bo‘yicha"
+        },
+        {
+          "k": "4 hafta",
+          "h": "Pilot",
+          "p": "Ma’lumotlaringizda bitta jarayon.",
+          "price": "{pilot} dan"
+        },
+        {
+          "k": "Pilotdan keyin",
+          "h": "Integratsiya",
+          "p": "Tizimlaringizga ulash, hajmi smeta bo‘yicha.",
+          "price": "{integration} dan"
+        },
+        {
+          "k": "Bir kun",
+          "h": "Namoyish kuni",
+          "p": "Mijoz ma’lumotlarida bir kun, natija shu kuniyoq.",
+          "price": "{demoDay}"
         },
         {
           "k": "6–8 hafta",
           "h": "SI-strategiya va transformatsiya yo‘l xaritasi",
           "p": "Direktorlar kengashi darajasidagi strategiya: maqsadli model, ustuvorliklar, byudjet, jamoa, xavflar va uch yillik yo‘l xaritasi.",
-          "price": "{strategy} dan"
+          "price": "So‘rov bo‘yicha"
         },
         {
           "k": "6–10 hafta",
           "h": "Suveren SI arxitekturasi",
           "p": "Yopiq konturdagi yoki on-premise SI-platforma uchun arxitektura, xavfsizlik modeli va infratuzilma spetsifikatsiyasi.",
-          "price": "{architecture} dan"
+          "price": "So‘rov bo‘yicha"
         },
         {
           "k": "Dastur",
           "h": "Rahbariyat uchun SI-dastur",
           "p": "Top-jamoa uchun yopiq dastur: SI nimalarga qodir, uni qanday boshqarish va natijani qanday o‘lchash kerak. Sizning haqiqiy keyslaringizda.",
-          "price": "{academy} dan"
+          "price": "So‘rov bo‘yicha"
         },
         {
           "k": "Har oy",
           "h": "Chief AI Officer xizmat sifatida",
           "p": "Rahbariyatingiz bilan ishlaydigan katta maslahatchi: ustuvorliklar, yetkazib beruvchilarni tanlash, SI-loyihalarni nazorat qilish.",
-          "price": "{advisory} dan",
-          "unit": "oyiga"
+          "price": "So‘rov bo‘yicha"
         }
       ]
     },
@@ -1816,15 +1837,15 @@
         "items": [
           [
             "Qanday ta’sir kutish mumkin?",
-            "Jarayonga bog‘liq. Odatiy natijalar: kundalik operatsiyalar bir necha baravar kam vaqt oladi, rahbariyat savollariga kunlar emas, soniyalar ichida javob beriladi, muddatlar o‘tib ketishidan yo‘qotishlar kamayadi. Tashkilotingiz uchun aniq baholashni diagnostika sizning raqamlaringiz asosida beradi."
+            "Jarayonga bog‘liq. Odatiy natijalar: kundalik operatsiyalar bir necha baravar kam vaqt oladi, rahbariyat savollariga kunlar emas, soniyalar ichida javob beriladi, muddatlar o‘tib ketishidan yo‘qotishlar kamayadi. Tashkilotingiz uchun samara bahosini sizning raqamlaringiz asosida audit, Enterprise uchun diagnostika beradi."
           ],
           [
             "Birinchi natija qachon bo‘ladi?",
-            "Baholangan imkoniyatlar xaritasi — 3–4 haftadan keyin. Bitta jarayonda ishlaydigan pilot — diagnostikadan keyin 6–10 haftada."
+            "Audit 2 ish kunigacha davom etadi. Bitta jarayonda ishlaydigan pilot 4 haftada tayyor bo‘ladi. Enterprise uchun baholangan imkoniyatlar xaritasi 3–4 haftalik diagnostikadan keyin tayyor bo‘ladi."
           ],
           [
             "Agar natija bo‘lmasa-chi?",
-            "Ish alohida qabul qilinadigan bosqichlarga bo‘lingan va {diagnostic} dan diagnostikadan boshlanadi. Sarmoya o‘zini oqlaydigan jarayonlarni topmasak, buni ishlab chiqish boshlanishidan oldin aytamiz."
+            "Ish alohida qabul qilinadigan bosqichlarga bo‘lingan va {audit} turadigan auditdan boshlanadi. Sarmoya o‘zini oqlaydigan jarayonlarni topmasak, buni ishlab chiqish boshlanishidan oldin aytamiz. Enterprise uchun ish diagnostikadan boshlanadi, narxi so‘rov bo‘yicha."
           ],
           [
             "Nega buni o‘z IT jamoamiz bilan qilmaslik kerak?",
@@ -1836,7 +1857,7 @@
           ],
           [
             "Loyihamizda kim ishlaydi?",
-            "Loyihani diagnostikadan ishga tushirishgacha olib boradigan yetakchi muhandis va vazifaga mos jamoa. Ishtirokchilarning ismlari va tajribasini boshlashdan oldin bilasiz."
+            "Loyihani auditdan ishga tushirishgacha olib boradigan yetakchi muhandis va vazifaga mos jamoa. Ishtirokchilarning ismlari va tajribasini boshlashdan oldin bilasiz."
           ]
         ]
       },
@@ -1846,7 +1867,7 @@
         "items": [
           [
             "Bu qancha turadi?",
-            "Strategik sessiya bepul. Diagnostika — {diagnostic} dan, ishlab chiqishga hisoblanadi. Kalit topshirish asosida ishlab chiqish: Foundation {foundation} dan, Enterprise {enterprise} dan, Sovereign {sovereign} dan. Batafsil [«Narxlar»](/pricing) sahifasida."
+            "Konsultatsiya bepul, 45 daqiqa. Audit {audit}, alohida to‘lanadi va pilot narxiga hisoblanmaydi. Pilot {pilot} dan, 4 hafta, integratsiya {integration} dan. Paketlar: Vault {vault} dan va oyiga {vaultMonthly} dan, BlackGust {blackgust} dan va oyiga {blackgustMonthly} dan, BlackGust Group {group} dan va oyiga {groupMonthly} dan, Enterprise so‘rov bo‘yicha. Enterprise uchun ish diagnostikadan boshlanadi, narxi so‘rov bo‘yicha. Batafsil [«Narxlar»](/pricing) sahifasida."
           ],
           [
             "Hisob qaysi valyutada beriladi?",
@@ -1884,7 +1905,7 @@
           ],
           [
             "Mahalliy modellar uchun qanday serverlar kerak?",
-            "Yuklama va tanlangan modellarga bog‘liq. Yopiq kontur uchun odatda GPU serverlar kerak. Spetsifikatsiyani diagnostikada tayyorlaymiz."
+            "Yuklama va tanlangan modellarga bog‘liq. Yopiq kontur uchun odatda GPU serverlar kerak. Enterprise uchun spetsifikatsiyani diagnostikada tayyorlaymiz."
           ],
           [
             "Foydalanuvchilar tizimga qanday kiradi?",
@@ -2015,12 +2036,12 @@
       }
     },
     "hoursTitle": "Ish vaqti",
-    "hours": "Du–Sh, Toshkent vaqti bilan 9:00–19:00 (GMT+5). Maslahatchi bir soat ichida javob beradi; SI-yordamchi — kecha-kunduz.",
+    "hours": "Du–Sh, Toshkent vaqti bilan 9:00–19:00 (GMT+5). Maslahatchi bir soat ichida javob beradi.",
     "nextTitle": "Keyin nima bo‘ladi",
     "next": [
       "Maslahatchi vazifa va qulay vaqtni aniqlaydi",
       "Rahbariyat bilan suhbat: vazifa hal qilinadimi va nimadan boshlash kerak",
-      "Qamrov va muddatlar bilan diagnostika taklifi"
+      "Qamrov va muddatlar bilan audit taklifi, Enterprise uchun diagnostika taklifi"
     ],
     "form": {
       "name": "Ism",
@@ -2042,7 +2063,8 @@
       ],
       "interests": [
         "Strategik sessiya",
-        "Diagnostika",
+        "Audit",
+        "Enterprise uchun diagnostika",
         "Platforma namoyishi",
         "Ishlab chiqish",
         "Xavfsizlik hujjatlari",
@@ -2102,7 +2124,7 @@
         ],
         [
           "BlackGust",
-          "Davlat organlari, milliy kompaniyalar va yirik xoldinglar: kalit topshirish asosidagi tashkilot modeli, suveren joylashtirish, {foundation} dan shartnomalar.",
+          "Davlat organlari, milliy kompaniyalar va yirik xoldinglar: kalit topshirish asosidagi tashkilot modeli, suveren joylashtirish, Enterprise so‘rov bo‘yicha.",
           "blackgust.uz"
         ]
       ]
