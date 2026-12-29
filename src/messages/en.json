@@ -426,8 +426,8 @@
         {
           "dur": "Up to 2 business days",
           "title": "Audit",
-          "text": "Processes, systems, data, architecture and impact estimate.",
-          "out": "An impact estimate. For Enterprise, a diagnostic, 3–4 weeks: an opportunity map and a development plan"
+          "text": "One process: how it works, which systems and data it involves.",
+          "out": "An impact estimate and the pilot scope. For Enterprise, a diagnostic, 3–4 weeks: an opportunity map and a development plan"
         },
         {
           "dur": "4 weeks",
@@ -942,13 +942,13 @@
           "dur": "Audit {audit}, up to 2 business days · Diagnostic for Enterprise on request, 3–4 weeks",
           "title": "Audit, or a diagnostic for Enterprise",
           "list": [
-            "Audit: processes, systems, data, architecture",
+            "Audit: one process, its systems and data, the effect of AI, the pilot scope",
             "Diagnostic for Enterprise: interviews with leadership and process owners",
             "Review of systems, data and data quality",
             "Baseline metrics",
             "3–5 candidate processes with impact estimates"
           ],
-          "out": "An audit of everything: processes, systems, data, architecture and impact estimate. Paid separately, not credited toward the pilot. The diagnostic for Enterprise gives an opportunity map, an ROI estimate and a development plan. The document is yours even if we go no further."
+          "out": "An audit of one process: how it works, which systems and data it involves, what effect AI will have and what the pilot will include. Paid separately, not credited toward the pilot. The diagnostic for Enterprise gives an opportunity map, an ROI estimate and a development plan. The document is yours even if we go no further."
         },
         {
           "dur": "4 weeks · from {pilot}",
@@ -1543,7 +1543,7 @@
         {
           "k": "Up to 2 business days",
           "h": "Audit",
-          "p": "An audit of everything: processes, systems, data, architecture and impact estimate. Paid separately, not credited toward the pilot.",
+          "p": "An audit of one process: how it works, which systems and data it involves, what effect AI will have and what the pilot will include. Paid separately, not credited toward the pilot.",
           "price": "{audit}"
         },
         {

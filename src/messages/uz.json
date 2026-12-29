@@ -426,8 +426,8 @@
         {
           "dur": "2 ish kunigacha",
           "title": "Audit",
-          "text": "Jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi.",
-          "out": "Samara bahosi. Enterprise uchun diagnostika, 3–4 hafta: imkoniyatlar xaritasi va ishlab chiqish rejasi"
+          "text": "Bitta jarayon: u qanday tuzilgan, unda qaysi tizimlar va ma’lumotlar ishtirok etadi.",
+          "out": "Samara bahosi va pilot tarkibi. Enterprise uchun diagnostika, 3–4 hafta: imkoniyatlar xaritasi va ishlab chiqish rejasi"
         },
         {
           "dur": "4 hafta",
@@ -942,13 +942,13 @@
           "dur": "Audit {audit}, 2 ish kunigacha · Enterprise uchun diagnostika so‘rov bo‘yicha, 3–4 hafta",
           "title": "Audit yoki Enterprise uchun diagnostika",
           "list": [
-            "Audit: jarayonlar, tizimlar, ma’lumotlar, arxitektura",
+            "Audit: bitta jarayon, uning tizimlari va ma’lumotlari, SI samarasi, pilot tarkibi",
             "Enterprise uchun diagnostika: rahbariyat va jarayon egalari bilan intervyular",
             "Tizimlar, ma’lumotlar va ularning sifatini tahlil qilish",
             "Boshlang‘ich ko‘rsatkichlar",
             "Ta’siri baholangan 3–5 nomzod jarayon"
           ],
-          "out": "Hammasining auditi: jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi. Enterprise uchun diagnostika imkoniyatlar xaritasi, o‘zini oqlash bahosi va ishlab chiqish rejasini beradi. Agar davom etmasak ham, hujjat sizda qoladi."
+          "out": "Bitta jarayon auditi: u qanday tuzilgan, unda qaysi tizimlar va ma’lumotlar ishtirok etadi, SI qanday samara beradi va pilotga nimalar kiradi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi. Enterprise uchun diagnostika imkoniyatlar xaritasi, o‘zini oqlash bahosi va ishlab chiqish rejasini beradi. Agar davom etmasak ham, hujjat sizda qoladi."
         },
         {
           "dur": "4 hafta · {pilot} dan",
@@ -1543,7 +1543,7 @@
         {
           "k": "2 ish kunigacha",
           "h": "Audit",
-          "p": "Hammasining auditi: jarayonlar, tizimlar, ma’lumotlar, arxitektura va samara bahosi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi.",
+          "p": "Bitta jarayon auditi: u qanday tuzilgan, unda qaysi tizimlar va ma’lumotlar ishtirok etadi, SI qanday samara beradi va pilotga nimalar kiradi. Alohida to‘lanadi, pilot narxiga hisoblanmaydi.",
           "price": "{audit}"
         },
         {
